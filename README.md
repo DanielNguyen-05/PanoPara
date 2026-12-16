@@ -8,7 +8,7 @@ CSC14120 – Parallel Programming · **Group 09**
 | 23127157 | Nguyễn Hoàng Gia Bảo |
 | 23127165 | Nguyễn Hải Đăng |
 
-**Presentation video (YouTube, unlisted):** VIDEO_LINK_TO_BE_ADDED
+**Presentation video (YouTube, unlisted):** https://youtu.be/-wToOk5sSUw
 
 Two overlapping photos taken by **rotating** the camera are stitched into one panorama with a 6-stage pipeline: grayscale + Gaussian blur → FAST keypoints → ORB-style descriptors → Hamming matching with the ratio test → RANSAC homography → inverse warping with feathering. One program contains every version: **V0** (sequential C++), **V1** (basic CUDA, every stage on the GPU) and the optimized versions **V2, V3, …**, each adding one optimization to the previous one. Every CUDA version produces **exactly the same result as V0, bit for bit** (checked with `--verify`).
 

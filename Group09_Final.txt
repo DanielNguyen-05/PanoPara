@@ -1,0 +1,20 @@
+CSC14120 - Parallel Programming - Final Project
+Group 09 - Panorama image stitching on the GPU
+
+Members:
+  23127004 - Lê Nhật Khôi
+  23127157 - Nguyễn Hoàng Gia Bảo
+  23127165 - Nguyễn Hải Đăng
+
+Submission package (Google Drive, zip file, too large for Moodle):
+  https://drive.google.com/file/d/1ldCDZ-_SkVwNrFGXdCKRTHgCC-TqRHgc/view?usp=sharing
+
+Presentation video (YouTube, unlisted) - we also write it in README and Report:
+  https://youtu.be/-wToOk5sSUw
+
+Contents of Group09_Final.zip:
+  Group09_Final.ipynb         report notebook (all outputs saved)
+  Group09_Final.pdf           the notebook exported to PDF
+  Group09_Final_Slides.pdf    presentation slides
+  README.md                   setup, build and run instructions
+  src/                        all source code (.cu, .cpp, .h, .cuh, tools/)
